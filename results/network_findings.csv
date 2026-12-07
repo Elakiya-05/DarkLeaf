@@ -1,0 +1,4 @@
+category,indicator,target,details,packet_range,confidence
+Port Scan,10.10.0.50,10.10.0.20,"SYN scan across 12 ports; open=[21, 22, 445]",1-23,Confirmed
+FTP Credentials,backup_svc,10.10.0.20:21,Plaintext FTP login from 10.10.0.12 (login_success=True),29-32,Confirmed
+C2 Beacon,45.77.201.9,10.10.0.12,15 HTTP GET beacons; mean interval 19.991s; decoded domain=update.darkleaf-c2.net,33-61,Confirmed

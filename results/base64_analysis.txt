@@ -1,0 +1,14 @@
+OPERATION DARKLEAF — BASE64 C2 OBFUSCATION ANALYSIS
+============================================================
+Evidence Reference : evidence_network.pcap Packets #33-#62
+HTTP Header        : X-Update
+Associated C2 IP   : 45.77.201.9
+Encoded Value      : dXBkYXRlLmRhcmtsZWFmLWMyLm5ldA==
+Decoded Value      : update.darkleaf-c2.net
+Valid Domain       : True
+
+[Obfuscation Technique]
+  HTTP header steganography / Base64 obfuscation: the beacon request uses a decoy Host header ('cdn-mirror.example') while embedding the real C2 domain in a custom 'X-Update' header encoded with standard Base64.
+
+[Why Encoding Is Not Encryption]
+  Base64 is a reversible binary-to-text encoding scheme (RFC 4648) that uses a fixed 64-character alphabet and requires NO secret key. Anyone who observes the encoded string 'dXBkYXRlLmRhcmtsZWFmLWMyLm5ldA==' can trivially decode it back to 'update.darkleaf-c2.net'. In contrast, encryption transforms plaintext into ciphertext using a cryptographic algorithm and a secret key, providing confidentiality against unauthorized observers.

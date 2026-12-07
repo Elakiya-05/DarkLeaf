@@ -1,0 +1,10 @@
+OPERATION DARKLEAF — COMPROMISED ACCOUNT REPORT
+=======================================================
+Compromised Username : backup_svc
+Source IP            : 45.77.201.9
+Timestamp            : Dec 01 02:41:22
+Auth Method          : password
+Log Line             : #17
+Prior Failures (IP)  : 10
+FTP Username Match   : True (SSH auth.log does not log plaintext passwords; username matches Phase 1 FTP account 'backup_svc', indicating probable credential reuse across FTP and SSH.)
+Raw Log Line         : Dec 01 02:41:22 appserver01 sshd[2196]: Accepted password for backup_svc from 45.77.201.9 port 58554 ssh2

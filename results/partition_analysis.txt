@@ -1,0 +1,16 @@
+OPERATION DARKLEAF — PARTITION & FILESYSTEM ANALYSIS
+============================================================
+Image File        : C:\Users\Elakiya\OneDrive\Desktop\Darkleaf\Operation_DarkLeaf\data\private_evidence\evidence_disk.img
+Image Size        : 4194304 bytes
+SHA-256 Expected  : 048d855597d5345e58498caa71e8959862c694f38b7392ead7aac342998162de
+SHA-256 Actual    : 048d855597d5345e58498caa71e8959862c694f38b7392ead7aac342998162de
+Integrity Status  : PASS
+Layout Type       : Unpartitioned Raw Volume (Superfloppy VBR)
+Boot Signature    : 0x55aa
+OEM Name          : MSWIN4.1
+Filesystem Type   : FAT12
+Bytes / Sector    : 512
+Sectors / Cluster : 4 (2048 bytes)
+FAT Offset        : 512 bytes
+Root Dir Offset   : 8704 bytes
+Data Area Offset  : 15872 bytes

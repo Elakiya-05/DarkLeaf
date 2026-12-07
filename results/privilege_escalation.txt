@@ -1,0 +1,8 @@
+OPERATION DARKLEAF — PRIVILEGE ESCALATION REPORT
+=======================================================
+Line #18 | Dec 01 02:41:42 | backup_svc -> root
+  TTY     : pts/1 | PWD: /home/backup_svc
+  Command : /bin/bash
+Line #19 | Dec 01 02:41:51 | backup_svc -> root
+  TTY     : pts/1 | PWD: /root
+  Command : /usr/bin/crontab -e

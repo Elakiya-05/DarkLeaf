@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Private Forensic Evidence (NEVER commit original evidence or unredacted secrets)
+data/private_evidence/
+*.pcap
+*.pcapng
+*.img
+*.dd
+*.e01
+*.log
+
+# Sensitive outputs, recovered files, & unredacted screenshots/reports
+results/recovered_files/
+results/network_analysis.json
+results/network_analysis.txt
+results/network_evidence_references.csv
+results/disk_analysis.json
+results/disk_findings.txt
+results/darkleaf_investigation.db
+screenshots/phase1_ftp_credentials.png
+screenshots/phase3_deleted_file_recovery.png
+screenshots/phase3_flag_extraction.png
+reports/*.pdf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

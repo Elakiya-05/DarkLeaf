@@ -1,0 +1,4 @@
+artifact,entry_index,directory_offset_bytes,data_offset_bytes,size_bytes,status,notes
+README.TXT,1,8736,15872,56,VISIBLE,Visible file
+NOTES.TXT,2,8768,17920,63,VISIBLE,Visible file
+?TAGING.TXT,3,8800,19968,240,DELETED,Recovered deleted staging list

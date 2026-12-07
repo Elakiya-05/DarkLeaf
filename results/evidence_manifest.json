@@ -1,0 +1,40 @@
+{
+  "pcap": {
+    "evidence_id": "pcap",
+    "filename": "evidence_network.pcap",
+    "path": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\data\\private_evidence\\evidence_network.pcap",
+    "size_bytes": 6636,
+    "sha256": "32e692e63c7291cc2ea697f579eebc5ffb4ce10904fc13b7da8e4380dc1903e4",
+    "readable": true,
+    "verified_at_utc": "2026-12-07T11:35:29.091504+00:00"
+  },
+  "auth_log": {
+    "evidence_id": "auth_log",
+    "filename": "evidence_auth.log",
+    "path": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\data\\private_evidence\\evidence_auth.log",
+    "size_bytes": 2430,
+    "sha256": "c68af04453b19584104862623f23a90b15469f71b4105584bc9ab36997c89cf1",
+    "readable": true,
+    "verified_at_utc": "2026-12-07T11:35:29.092214+00:00"
+  },
+  "disk_img": {
+    "evidence_id": "disk_img",
+    "filename": "evidence_disk.img",
+    "path": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\data\\private_evidence\\evidence_disk.img",
+    "size_bytes": 4194304,
+    "sha256": "048d855597d5345e58498caa71e8959862c694f38b7392ead7aac342998162de",
+    "readable": true,
+    "verified_at_utc": "2026-12-07T11:35:29.099566+00:00",
+    "expected_sha256": "048d855597d5345e58498caa71e8959862c694f38b7392ead7aac342998162de",
+    "integrity_match": true
+  },
+  "challenge_pdf": {
+    "evidence_id": "challenge_pdf",
+    "filename": "Operation_DarkLeaf_Challenge.pdf",
+    "path": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\data\\private_evidence\\Operation_DarkLeaf_Challenge.pdf",
+    "size_bytes": 546045,
+    "sha256": "d13f84a7e5684ededd9b77c542e80693aed582f9cae66a81352849780a56a224",
+    "readable": true,
+    "verified_at_utc": "2026-12-07T11:35:29.101667+00:00"
+  }
+}

