@@ -22,9 +22,9 @@ def render_mitre_attack(bundle: Dict[str, Any]) -> None:
         return
 
     df = mitre_csv["data"]
-    tactics = sorted(df["tactic"].unique())
+    tactics = sorted(df["tactic"].fillna("Unknown").astype(str).unique())
     selected_tactics = st.multiselect("Filter by MITRE Tactic", tactics, default=tactics)
-    filtered = df[df["tactic"].isin(selected_tactics)]
+    filtered = df[df["tactic"].fillna("Unknown").astype(str).isin(selected_tactics)]
 
     st.plotly_chart(make_mitre_chart(filtered), use_container_width=True)
     st.dataframe(filtered, use_container_width=True)

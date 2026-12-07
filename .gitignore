@@ -24,11 +24,6 @@ data/private_evidence/
 
 # Sensitive outputs, recovered files, & unredacted screenshots/reports
 results/recovered_files/
-results/network_analysis.json
-results/network_analysis.txt
-results/network_evidence_references.csv
-results/disk_analysis.json
-results/disk_findings.txt
 results/darkleaf_investigation.db
 screenshots/phase1_ftp_credentials.png
 screenshots/phase3_deleted_file_recovery.png

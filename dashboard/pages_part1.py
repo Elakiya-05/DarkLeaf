@@ -107,8 +107,9 @@ def render_network_forensics(bundle: Dict[str, Any]) -> None:
         refs_res = bundle["csv"]["network_evidence_references.csv"]
         if refs_res["status"] == "OK":
             df = refs_res["data"]
-            ip_filter = st.multiselect("Filter by Source IP", sorted(df["src_ip"].unique()), default=sorted(df["src_ip"].unique()))
-            st.dataframe(df[df["src_ip"].isin(ip_filter)], use_container_width=True)
+            ip_opts = sorted(df["src_ip"].fillna("N/A").astype(str).unique())
+            ip_filter = st.multiselect("Filter by Source IP", ip_opts, default=ip_opts)
+            st.dataframe(df[df["src_ip"].fillna("N/A").astype(str).isin(ip_filter)], use_container_width=True)
 
     with tab_screens:
         s1, s2 = st.columns(2)
@@ -152,8 +153,9 @@ def render_ssh_logs(bundle: Dict[str, Any]) -> None:
 
     with tab_logs:
         if not spray_df.empty:
-            acct_filter = st.multiselect("Filter Targeted Usernames", sorted(spray_df["username"].unique()), default=sorted(spray_df["username"].unique()))
-            st.dataframe(spray_df[spray_df["username"].isin(acct_filter)], use_container_width=True)
+            acct_opts = sorted(spray_df["username"].fillna("N/A").astype(str).unique())
+            acct_filter = st.multiselect("Filter Targeted Usernames", acct_opts, default=acct_opts)
+            st.dataframe(spray_df[spray_df["username"].fillna("N/A").astype(str).isin(acct_filter)], use_container_width=True)
         with st.expander("Privilege Escalation & Persistence Details", expanded=True):
             st.json({"privilege_escalation": data.get("privilege_escalation", []), "persistence": data.get("persistence", {})})
 
@@ -219,9 +221,9 @@ def render_evidence_correlation(bundle: Dict[str, Any]) -> None:
         return
 
     df = corr_csv["data"]
-    conf_opts = sorted(df["confidence"].unique())
+    conf_opts = sorted(df["confidence"].fillna("unverified").astype(str).unique())
     selected_conf = st.multiselect("Filter by Confidence Level", conf_opts, default=conf_opts)
-    filtered = df[df["confidence"].isin(selected_conf)]
+    filtered = df[df["confidence"].fillna("unverified").astype(str).isin(selected_conf)]
     st.dataframe(filtered, use_container_width=True)
 
     corr_json = bundle["json"]["correlation"]
@@ -244,13 +246,18 @@ def render_attack_timeline(bundle: Dict[str, Any]) -> None:
         return
 
     df = tl_csv["data"]
+    ev_opts = sorted(df["evidence_file"].fillna("N/A").astype(str).unique())
+    conf_opts = sorted(df["confidence"].fillna("unverified").astype(str).unique())
     col1, col2 = st.columns(2)
     with col1:
-        ev_filter = st.multiselect("Filter by Evidence Source", sorted(df["evidence_file"].unique()), default=sorted(df["evidence_file"].unique()))
+        ev_filter = st.multiselect("Filter by Evidence Source", ev_opts, default=ev_opts)
     with col2:
-        conf_filter = st.multiselect("Filter by Confidence", sorted(df["confidence"].unique()), default=sorted(df["confidence"].unique()))
+        conf_filter = st.multiselect("Filter by Confidence", conf_opts, default=conf_opts)
 
-    filtered = df[df["evidence_file"].isin(ev_filter) & df["confidence"].isin(conf_filter)]
+    filtered = df[
+        df["evidence_file"].fillna("N/A").astype(str).isin(ev_filter)
+        & df["confidence"].fillna("unverified").astype(str).isin(conf_filter)
+    ]
     st.caption("Note: PCAP capture timestamps (epoch 2000–2400s), syslog timestamps (Dec 01 local), and un-timestamped FAT12 artifacts are kept distinct.")
     st.dataframe(filtered, use_container_width=True)
 

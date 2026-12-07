@@ -1,0 +1,166 @@
+{
+  "evidence_file": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\data\\private_evidence\\evidence_disk.img",
+  "integrity": {
+    "image_path": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\data\\private_evidence\\evidence_disk.img",
+    "filename": "evidence_disk.img",
+    "size_bytes": 4194304,
+    "expected_sha256": "048d855597d5345e58498caa71e8959862c694f38b7392ead7aac342998162de",
+    "actual_sha256": "048d855597d5345e58498caa71e8959862c694f38b7392ead7aac342998162de",
+    "status": "PASS",
+    "integrity_match": true,
+    "tool_used": "Python hashlib.sha256 (read-only binary stream)"
+  },
+  "partition_info": {
+    "layout_type": "Unpartitioned Raw Volume (Superfloppy VBR)",
+    "boot_signature": "55aa",
+    "oem_name": "MSWIN4.1",
+    "partition_count": 1,
+    "partitions": [
+      {
+        "partition_number": 1,
+        "type_hex": "N/A (Direct VBR)",
+        "start_lba": 0,
+        "offset_bytes": 0,
+        "sectors": 8192,
+        "size_bytes": 4194304
+      }
+    ]
+  },
+  "filesystem": {
+    "type": "FAT12",
+    "oem_name": "MSWIN4.1",
+    "volume_label": "NO NAME",
+    "bytes_per_sector": 512,
+    "sectors_per_cluster": 4,
+    "cluster_size_bytes": 2048,
+    "reserved_sectors": 1,
+    "num_fats": 2,
+    "root_entries_max": 224,
+    "total_sectors": 8192,
+    "sectors_per_fat": 8,
+    "fat_offset_bytes": 512,
+    "root_dir_offset_bytes": 8704,
+    "data_offset_bytes": 15872
+  },
+  "visible_files_count": 2,
+  "deleted_files_count": 1,
+  "entries": [
+    {
+      "entry_index": 0,
+      "directory_offset_bytes": 8704,
+      "filename": "NONAME",
+      "status": "VISIBLE",
+      "is_deleted": false,
+      "is_directory": false,
+      "is_volume_label": true,
+      "attributes_hex": "0x08",
+      "start_cluster": 0,
+      "data_offset_bytes": null,
+      "size_bytes": 0,
+      "created_at": "2026-12-03 06:00:20",
+      "modified_at": "2026-12-03 06:00:20"
+    },
+    {
+      "entry_index": 1,
+      "directory_offset_bytes": 8736,
+      "filename": "README.TXT",
+      "status": "VISIBLE",
+      "is_deleted": false,
+      "is_directory": false,
+      "is_volume_label": false,
+      "attributes_hex": "0x00",
+      "start_cluster": 2,
+      "data_offset_bytes": 15872,
+      "size_bytes": 56,
+      "created_at": "2026-12-03 11:30:20",
+      "modified_at": "2026-12-03 11:30:20"
+    },
+    {
+      "entry_index": 2,
+      "directory_offset_bytes": 8768,
+      "filename": "NOTES.TXT",
+      "status": "VISIBLE",
+      "is_deleted": false,
+      "is_directory": false,
+      "is_volume_label": false,
+      "attributes_hex": "0x00",
+      "start_cluster": 3,
+      "data_offset_bytes": 17920,
+      "size_bytes": 63,
+      "created_at": "2026-12-03 11:30:20",
+      "modified_at": "2026-12-03 11:30:20"
+    },
+    {
+      "entry_index": 3,
+      "directory_offset_bytes": 8800,
+      "filename": "?TAGING.TXT",
+      "status": "DELETED",
+      "is_deleted": true,
+      "is_directory": false,
+      "is_volume_label": false,
+      "attributes_hex": "0x00",
+      "start_cluster": 4,
+      "data_offset_bytes": 19968,
+      "size_bytes": 240,
+      "created_at": "2026-12-03 11:30:20",
+      "modified_at": "2026-12-03 11:30:20"
+    }
+  ],
+  "recovered_files": [
+    {
+      "original_entry": "?TAGING.TXT",
+      "recovered_filename": "_deleted_TAGING.TXT",
+      "recovered_path": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\results\\recovered_files\\_deleted_TAGING.TXT",
+      "start_cluster": 4,
+      "data_offset_bytes": 19968,
+      "size_bytes": 240,
+      "sha256": "4efdb8f94658a3a20aeefdde069872e507d9f91e95dd4180162e1023006801a7",
+      "recovery_status": "RECOVERED",
+      "content_text": "=== STAGING LIST (attacker) ===\r\nCompromised account: backup_svc\r\nExfil target: 45.77.201.9 (C2)\r\nFiles staged: customers.csv, payroll_2026.xlsx, vpn_keys.zip\r\nPersistence: root crontab calling gate.php\r\nFLAG{[REDACTED]}\r\n",
+      "indicators": {
+        "flags": [
+          "[REDACTED]"
+        ],
+        "flag_found": true,
+        "staged_files": [
+          "customers.csv",
+          "payroll_2026.xlsx",
+          "vpn_keys.zip"
+        ],
+        "ips_mentioned": [
+          "45.77.201.9"
+        ],
+        "cross_phase_matches": [
+          "backup_svc",
+          "45.77.201.9",
+          "gate.php"
+        ]
+      }
+    }
+  ],
+  "summary_indicators": {
+    "disk_integrity_status": "PASS",
+    "filesystem_type": "FAT12",
+    "visible_files": [
+      "README.TXT",
+      "NOTES.TXT"
+    ],
+    "deleted_files": [
+      "?TAGING.TXT"
+    ],
+    "staged_files": [
+      "customers.csv",
+      "payroll_2026.xlsx",
+      "vpn_keys.zip"
+    ],
+    "flags": [
+      "[REDACTED]"
+    ],
+    "flag_value": "[REDACTED]",
+    "cross_phase_matches": [
+      "backup_svc",
+      "45.77.201.9",
+      "gate.php"
+    ]
+  }
+}

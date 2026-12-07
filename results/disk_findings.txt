@@ -1,0 +1,9 @@
+OPERATION DARKLEAF — PHASE 3 DISK FORENSICS FINDINGS
+============================================================
+Integrity Status  : PASS (048d855597d5345e58498caa71e8959862c694f38b7392ead7aac342998162de)
+Filesystem        : FAT12 (Unpartitioned Raw Volume (Superfloppy VBR))
+Visible Files     : ['README.TXT', 'NOTES.TXT']
+Deleted Files     : ['?TAGING.TXT']
+Staged Files      : ['customers.csv', 'payroll_2026.xlsx', 'vpn_keys.zip']
+Extracted Flag    : [REDACTED]
+Cross-Phase Match : ['backup_svc', '45.77.201.9', 'gate.php']

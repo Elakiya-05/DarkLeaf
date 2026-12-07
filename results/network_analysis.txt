@@ -1,0 +1,25 @@
+OPERATION DARKLEAF — PHASE 1 NETWORK FORENSICS REPORT
+============================================================
+Evidence File : C:\Users\Elakiya\OneDrive\Desktop\Darkleaf\Operation_DarkLeaf\data\private_evidence\evidence_network.pcap
+Total Packets : 62
+
+[1] PORT SCAN & ATTACKER IDENTIFICATION
+  Attacker IP   : 10.10.0.50
+  Target Server : 10.10.0.20
+  Open Ports    : [21, 22, 445]
+    - Port 21/FTP (SYN pkt #1, SYN-ACK pkt #2)
+    - Port 22/SSH (SYN pkt #3, SYN-ACK pkt #4)
+    - Port 445/SMB (SYN pkt #17, SYN-ACK pkt #18)
+
+[2] FTP CREDENTIAL EXTRACTION
+  Client IP     : 10.10.0.12
+  Username      : backup_svc
+  Password      : [REDACTED]
+  Packets       : USER pkt #29, PASS pkt #31, 230 pkt #32
+
+[3] C2 BEACON & BASE64 DECODING
+  Internal Host : 10.10.0.12
+  C2 IP         : 45.77.201.9
+  Mean Interval : 19.991 s
+  Hidden Domain : update.darkleaf-c2.net
+  Header        : X-Update: dXBkYXRlLmRhcmtsZWFmLWMyLm5ldA== -> update.darkleaf-c2.net (pkt #33)

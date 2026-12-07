@@ -1,0 +1,30 @@
+finding_type,packet_number,timestamp_utc,src_ip,dst_ip,dst_port,detail
+Port Scan Probe,1,1970-01-01T00:33:20.237488+00:00,10.10.0.50,10.10.0.20,21,SYN -> OPEN (resp pkt #2)
+Port Scan Probe,3,1970-01-01T00:33:20.369630+00:00,10.10.0.50,10.10.0.20,22,SYN -> OPEN (resp pkt #4)
+Port Scan Probe,5,1970-01-01T00:33:20.658111+00:00,10.10.0.50,10.10.0.20,23,SYN -> CLOSED (resp pkt #6)
+Port Scan Probe,7,1970-01-01T00:33:20.905439+00:00,10.10.0.50,10.10.0.20,25,SYN -> CLOSED (resp pkt #8)
+Port Scan Probe,9,1970-01-01T00:33:21.087273+00:00,10.10.0.50,10.10.0.20,80,SYN -> CLOSED (resp pkt #10)
+Port Scan Probe,11,1970-01-01T00:33:21.437969+00:00,10.10.0.50,10.10.0.20,110,SYN -> CLOSED (resp pkt #12)
+Port Scan Probe,13,1970-01-01T00:33:21.639031+00:00,10.10.0.50,10.10.0.20,139,SYN -> CLOSED (resp pkt #14)
+Port Scan Probe,15,1970-01-01T00:33:21.937455+00:00,10.10.0.50,10.10.0.20,443,SYN -> CLOSED (resp pkt #16)
+Port Scan Probe,17,1970-01-01T00:33:22.063839+00:00,10.10.0.50,10.10.0.20,445,SYN -> OPEN (resp pkt #18)
+Port Scan Probe,19,1970-01-01T00:33:22.390464+00:00,10.10.0.50,10.10.0.20,3389,SYN -> CLOSED (resp pkt #20)
+Port Scan Probe,21,1970-01-01T00:33:22.614265+00:00,10.10.0.50,10.10.0.20,8080,SYN -> CLOSED (resp pkt #22)
+Port Scan Probe,23,1970-01-01T00:33:22.854868+00:00,10.10.0.50,10.10.0.20,5900,SYN -> CLOSED (resp pkt #24)
+FTP USER,29,1970-01-01T00:33:23.575347+00:00,10.10.0.12,10.10.0.20,21,USER backup_svc
+FTP PASS,31,1970-01-01T00:33:23.575347+00:00,10.10.0.12,10.10.0.20,21,PASS [REDACTED]
+C2 HTTP Beacon,33,1970-01-01T00:35:19.986241+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,35,1970-01-01T00:35:39.930874+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,37,1970-01-01T00:36:00.048625+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,39,1970-01-01T00:36:20.160557+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,41,1970-01-01T00:36:40.190327+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,43,1970-01-01T00:37:00.188373+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,45,1970-01-01T00:37:20.280151+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,47,1970-01-01T00:37:40.323735+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,49,1970-01-01T00:38:00.170961+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,51,1970-01-01T00:38:20.036946+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,53,1970-01-01T00:38:39.897740+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,55,1970-01-01T00:38:59.866419+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,57,1970-01-01T00:39:19.697468+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,59,1970-01-01T00:39:39.726678+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net
+C2 HTTP Beacon,61,1970-01-01T00:39:59.854019+00:00,10.10.0.12,45.77.201.9,80,Hidden domain: update.darkleaf-c2.net

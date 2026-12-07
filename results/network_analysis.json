@@ -1,0 +1,305 @@
+{
+  "evidence_file": "C:\\Users\\Elakiya\\OneDrive\\Desktop\\Darkleaf\\Operation_DarkLeaf\\data\\private_evidence\\evidence_network.pcap",
+  "total_packets": 62,
+  "attacker_ip": "10.10.0.50",
+  "target_server": "10.10.0.20",
+  "port_scan": {
+    "total_syn_packets": 13,
+    "total_syn_ack_packets": 4,
+    "scanners": [
+      {
+        "attacker_ip": "10.10.0.50",
+        "target_ip": "10.10.0.20",
+        "total_syn_probes": 12,
+        "unique_ports_probed": [
+          21,
+          22,
+          23,
+          25,
+          80,
+          110,
+          139,
+          443,
+          445,
+          3389,
+          5900,
+          8080
+        ],
+        "open_ports": [
+          {
+            "port": 21,
+            "service": "FTP",
+            "syn_packet": 1,
+            "syn_ack_packet": 2,
+            "timestamp": 2000.237488,
+            "timestamp_utc": "1970-01-01T00:33:20.237488+00:00"
+          },
+          {
+            "port": 22,
+            "service": "SSH",
+            "syn_packet": 3,
+            "syn_ack_packet": 4,
+            "timestamp": 2000.36963,
+            "timestamp_utc": "1970-01-01T00:33:20.369630+00:00"
+          },
+          {
+            "port": 445,
+            "service": "SMB",
+            "syn_packet": 17,
+            "syn_ack_packet": 18,
+            "timestamp": 2002.063839,
+            "timestamp_utc": "1970-01-01T00:33:22.063839+00:00"
+          }
+        ],
+        "closed_ports": [
+          23,
+          25,
+          80,
+          110,
+          139,
+          443,
+          3389,
+          5900,
+          8080
+        ],
+        "start_packet": 1,
+        "end_packet": 23,
+        "start_timestamp_epoch": 2000.237488,
+        "end_timestamp_epoch": 2002.854868,
+        "probes": [
+          {
+            "syn_packet": 1,
+            "timestamp_epoch": 2000.237488,
+            "timestamp_utc": "1970-01-01T00:33:20.237488+00:00",
+            "src_port": 23222,
+            "dst_port": 21,
+            "service": "FTP",
+            "status": "OPEN",
+            "response_packet": 2,
+            "response_timestamp_utc": "1970-01-01T00:33:20.342245+00:00"
+          },
+          {
+            "syn_packet": 3,
+            "timestamp_epoch": 2000.36963,
+            "timestamp_utc": "1970-01-01T00:33:20.369630+00:00",
+            "src_port": 5164,
+            "dst_port": 22,
+            "service": "SSH",
+            "status": "OPEN",
+            "response_packet": 4,
+            "response_timestamp_utc": "1970-01-01T00:33:20.508242+00:00"
+          },
+          {
+            "syn_packet": 5,
+            "timestamp_epoch": 2000.658111,
+            "timestamp_utc": "1970-01-01T00:33:20.658111+00:00",
+            "src_port": 25965,
+            "dst_port": 23,
+            "service": "Telnet",
+            "status": "CLOSED",
+            "response_packet": 6,
+            "response_timestamp_utc": "1970-01-01T00:33:20.886440+00:00"
+          },
+          {
+            "syn_packet": 7,
+            "timestamp_epoch": 2000.905439,
+            "timestamp_utc": "1970-01-01T00:33:20.905439+00:00",
+            "src_port": 16070,
+            "dst_port": 25,
+            "service": "SMTP",
+            "status": "CLOSED",
+            "response_packet": 8,
+            "response_timestamp_utc": "1970-01-01T00:33:21.019514+00:00"
+          },
+          {
+            "syn_packet": 9,
+            "timestamp_epoch": 2001.087273,
+            "timestamp_utc": "1970-01-01T00:33:21.087273+00:00",
+            "src_port": 6578,
+            "dst_port": 80,
+            "service": "HTTP",
+            "status": "CLOSED",
+            "response_packet": 10,
+            "response_timestamp_utc": "1970-01-01T00:33:21.229524+00:00"
+          },
+          {
+            "syn_packet": 11,
+            "timestamp_epoch": 2001.437969,
+            "timestamp_utc": "1970-01-01T00:33:21.437969+00:00",
+            "src_port": 5873,
+            "dst_port": 110,
+            "service": "POP3",
+            "status": "CLOSED",
+            "response_packet": 12,
+            "response_timestamp_utc": "1970-01-01T00:33:21.477681+00:00"
+          },
+          {
+            "syn_packet": 13,
+            "timestamp_epoch": 2001.639031,
+            "timestamp_utc": "1970-01-01T00:33:21.639031+00:00",
+            "src_port": 16630,
+            "dst_port": 139,
+            "service": "NetBIOS-SSN",
+            "status": "CLOSED",
+            "response_packet": 14,
+            "response_timestamp_utc": "1970-01-01T00:33:21.788951+00:00"
+          },
+          {
+            "syn_packet": 15,
+            "timestamp_epoch": 2001.937455,
+            "timestamp_utc": "1970-01-01T00:33:21.937455+00:00",
+            "src_port": 6054,
+            "dst_port": 443,
+            "service": "HTTPS",
+            "status": "CLOSED",
+            "response_packet": 16,
+            "response_timestamp_utc": "1970-01-01T00:33:22.042659+00:00"
+          },
+          {
+            "syn_packet": 17,
+            "timestamp_epoch": 2002.063839,
+            "timestamp_utc": "1970-01-01T00:33:22.063839+00:00",
+            "src_port": 16488,
+            "dst_port": 445,
+            "service": "SMB",
+            "status": "OPEN",
+            "response_packet": 18,
+            "response_timestamp_utc": "1970-01-01T00:33:22.279871+00:00"
+          },
+          {
+            "syn_packet": 19,
+            "timestamp_epoch": 2002.390464,
+            "timestamp_utc": "1970-01-01T00:33:22.390464+00:00",
+            "src_port": 20979,
+            "dst_port": 3389,
+            "service": "RDP",
+            "status": "CLOSED",
+            "response_packet": 20,
+            "response_timestamp_utc": "1970-01-01T00:33:22.530229+00:00"
+          },
+          {
+            "syn_packet": 21,
+            "timestamp_epoch": 2002.614265,
+            "timestamp_utc": "1970-01-01T00:33:22.614265+00:00",
+            "src_port": 39415,
+            "dst_port": 8080,
+            "service": "HTTP-Alt",
+            "status": "CLOSED",
+            "response_packet": 22,
+            "response_timestamp_utc": "1970-01-01T00:33:22.820135+00:00"
+          },
+          {
+            "syn_packet": 23,
+            "timestamp_epoch": 2002.854868,
+            "timestamp_utc": "1970-01-01T00:33:22.854868+00:00",
+            "src_port": 13844,
+            "dst_port": 5900,
+            "service": "VNC",
+            "status": "CLOSED",
+            "response_packet": 24,
+            "response_timestamp_utc": "1970-01-01T00:33:23.001957+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "ftp_credentials": [
+    {
+      "client_ip": "10.10.0.12",
+      "client_port": 44321,
+      "server_ip": "10.10.0.20",
+      "server_port": 21,
+      "username": "backup_svc",
+      "password": "[REDACTED]",
+      "user_packet": 29,
+      "pass_packet": 31,
+      "login_success": true,
+      "response_packet": 32,
+      "timestamp_utc": "1970-01-01T00:33:23.575347+00:00"
+    }
+  ],
+  "c2_beacons": [
+    {
+      "internal_host": "10.10.0.12",
+      "c2_ip": "45.77.201.9",
+      "c2_port": 80,
+      "beacon_count": 15,
+      "packet_numbers": [
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ],
+      "first_seen_epoch": 2119.986241,
+      "last_seen_epoch": 2399.854019,
+      "first_seen_utc": "1970-01-01T00:35:19.986241+00:00",
+      "last_seen_utc": "1970-01-01T00:39:59.854019+00:00",
+      "interval_stats": {
+        "count": 15,
+        "intervals_seconds": [
+          19.944633,
+          20.117751,
+          20.111932,
+          20.02977,
+          19.998046,
+          20.091778,
+          20.043584,
+          19.847226,
+          19.865985,
+          19.860794,
+          19.968679,
+          19.831049,
+          20.02921,
+          20.127341
+        ],
+        "mean_interval_seconds": 19.991,
+        "min_interval_seconds": 19.831,
+        "max_interval_seconds": 20.127,
+        "stdev_interval_seconds": 0.106
+      },
+      "request_lines": [
+        "GET /gate.php?id=BL12 HTTP/1.1"
+      ],
+      "http_headers": {
+        "Host": "cdn-mirror.example",
+        "X-Update": "dXBkYXRlLmRhcmtsZWFmLWMyLm5ldA=="
+      },
+      "decoded_indicators": [
+        {
+          "header": "X-Update",
+          "encoded_value": "dXBkYXRlLmRhcmtsZWFmLWMyLm5ldA==",
+          "decoded_value": "update.darkleaf-c2.net",
+          "packet_number": 33
+        }
+      ],
+      "hidden_c2_domain": "update.darkleaf-c2.net"
+    }
+  ],
+  "summary_indicators": {
+    "attacker_ip": "10.10.0.50",
+    "target_server": "10.10.0.20",
+    "open_ports": [
+      21,
+      22,
+      445
+    ],
+    "ftp_client_ip": "10.10.0.12",
+    "ftp_username": "backup_svc",
+    "ftp_password": "[REDACTED]",
+    "c2_internal_host": "10.10.0.12",
+    "c2_ip": "45.77.201.9",
+    "c2_beacon_interval_sec": 19.991,
+    "c2_hidden_domain": "update.darkleaf-c2.net"
+  }
+}
